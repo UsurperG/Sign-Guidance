@@ -6,6 +6,6 @@ Makes signs and path banners guide nearby guests to rides, facilities, or the pa
 
 1. Download and extract the release ZIP.
 2. On the OpenRCT2 title screen, open the red toolbox and select **Open custom content folder**.
-3. Copy `sign-guidance.js` into the `plugin` folder and reopen your park.
+3. Copy `sign-guidance-0.2.5.js` into the `plugin` folder and reopen your park.
 
 Requires an OpenRCT2 build with the path navigation API. For multiplayer, install the plugin on the host.
